@@ -10,8 +10,8 @@ const stackVariants = cva('flex', {
   },
   variants: {
     orientation: {
-      horizontal: 'flex-row',
-      vertical: 'flex-col',
+      horizontal: 'flex flex-row flex-wrap',
+      vertical: 'flex flex-col',
     },
     spacing: {
       lg: 'gap-8',
