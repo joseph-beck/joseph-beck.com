@@ -1,3 +1,4 @@
+import storybook from 'eslint-plugin-storybook'
 import noRelativeImportPaths from 'eslint-plugin-no-relative-import-paths'
 
 import { jblibConfig } from '@jblib/eslint'
@@ -19,9 +20,13 @@ const config: Linter.Config[] = [
       'no-relative-import-paths': noRelativeImportPaths,
     },
     rules: {
-      'no-relative-import-paths/no-relative-import-paths': ['error', { rootDir: '.', prefix: '@' }],
+      'no-relative-import-paths/no-relative-import-paths': [
+        'error',
+        { rootDir: '.', prefix: '@', allow: ['.storybook'] },
+      ],
     },
   },
+  ...storybook.configs['flat/recommended'],
 ]
 
 export default config
