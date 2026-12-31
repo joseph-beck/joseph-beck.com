@@ -33,4 +33,25 @@ const outline = meta.story({
   },
 })
 
-export { primary, secondary, outline }
+const ghost = meta.story({
+  title: 'Ghost',
+  args: {
+    variant: 'ghost',
+  },
+})
+
+const link = meta.story({
+  title: 'Link',
+  args: {
+    variant: 'link',
+  },
+})
+
+const destructive = meta.story({
+  title: 'Destructive',
+  args: {
+    variant: 'destructive',
+  },
+})
+
+export { primary, secondary, outline, ghost, link, destructive }

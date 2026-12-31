@@ -1,5 +1,6 @@
 import '@/app/globals.css'
 
+import { withThemeByClassName } from '@storybook/addon-themes'
 import { definePreview } from '@storybook/nextjs-vite'
 import { Geist, Geist_Mono } from 'next/font/google'
 
@@ -24,8 +25,15 @@ const fontMono = Geist_Mono({
 export default definePreview({
   addons: [],
   decorators: [
-    (Story) => (
-      <ThemeProvider>
+    withThemeByClassName({
+      defaultTheme: 'light',
+      themes: {
+        light: 'light',
+        dark: 'dark',
+      },
+    }),
+    (Story, context) => (
+      <ThemeProvider defaultTheme={context.globals.theme}>
         <div className={cn('antialiased', fontMono.variable, 'font-sans', geist.variable, geistMonoHeading.variable)}>
           <Story />
         </div>
