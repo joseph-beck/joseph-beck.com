@@ -13,17 +13,28 @@ const config: Linter.Config[] = [
   ...jblibJsonConfig,
   ...jblibNextConfig,
   {
-    ignores: ['**/*.mjs', '**/*.mts', 'next.config.ts', 'open-next.config.ts', '.open-next/**', '.wrangler/**'],
+    ignores: [
+      '**/*.mjs',
+      '**/*.mts',
+      'next.config.ts',
+      'open-next.config.ts',
+      '.open-next/**',
+      '.wrangler/**',
+      'storybook-static/**',
+    ],
   },
   {
     plugins: {
       'no-relative-import-paths': noRelativeImportPaths,
     },
     rules: {
-      'no-relative-import-paths/no-relative-import-paths': [
-        'error',
-        { rootDir: '.', prefix: '@', allow: ['.storybook'] },
-      ],
+      'no-relative-import-paths/no-relative-import-paths': ['error', { rootDir: '.', prefix: '@' }],
+    },
+  },
+  {
+    files: ['.storybook/**/*.{js,ts,tsx}'],
+    rules: {
+      'no-relative-import-paths/no-relative-import-paths': 'off',
     },
   },
   ...storybook.configs['flat/recommended'],

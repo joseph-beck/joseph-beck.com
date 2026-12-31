@@ -4,8 +4,8 @@ import { ThemeProvider as NextThemesProvider } from 'next-themes'
 import { type ComponentProps, type ReactElement, type ReactNode } from 'react'
 
 interface ThemeProviderProps extends ComponentProps<typeof NextThemesProvider> {
-  theme?: 'dark' | 'light' | 'system'
   children?: ReactNode
+  theme?: 'dark' | 'light' | 'system'
 }
 
 const ThemeProvider = ({ children, defaultTheme, ...props }: ThemeProviderProps): ReactElement => (

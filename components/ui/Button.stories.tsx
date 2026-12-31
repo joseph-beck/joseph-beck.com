@@ -2,56 +2,56 @@ import preview from '@/.storybook/preview'
 import { Button } from '@/components/ui/Button'
 
 const meta = preview.meta({
+  args: {
+    children: 'Lorem ipsum',
+    size: 'default',
+    variant: 'default',
+  },
   component: Button,
   parameters: {},
   title: 'Components/Button',
-  args: {
-    children: 'Lorem ipsum',
-    variant: 'default',
-    size: 'default',
-  },
 })
 
 const primary = meta.story({
-  title: 'Primary',
   args: {
     variant: 'default',
   },
+  title: 'Primary',
 })
 
 const secondary = meta.story({
-  title: 'Secondary',
   args: {
     variant: 'secondary',
   },
+  title: 'Secondary',
 })
 
 const outline = meta.story({
-  title: 'Outline',
   args: {
     variant: 'outline',
   },
+  title: 'Outline',
 })
 
 const ghost = meta.story({
-  title: 'Ghost',
   args: {
     variant: 'ghost',
   },
+  title: 'Ghost',
 })
 
 const link = meta.story({
-  title: 'Link',
   args: {
     variant: 'link',
   },
+  title: 'Link',
 })
 
 const destructive = meta.story({
-  title: 'Destructive',
   args: {
     variant: 'destructive',
   },
+  title: 'Destructive',
 })
 
-export { primary, secondary, outline, ghost, link, destructive }
+export { destructive, ghost, link, outline, primary, secondary }
