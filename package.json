@@ -21,7 +21,9 @@
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf-deploy": "opennextjs-cloudflare deploy",
     "cf-build": "opennextjs-cloudflare build",
-    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
@@ -52,6 +54,8 @@
     "@jblib/eslint-json": "0.0.4",
     "@jblib/eslint-next": "0.0.6",
     "@jblib/eslint-react": "0.0.8",
+    "@storybook/addon-themes": "^11.1.2",
+    "@storybook/nextjs-vite": "^11.1.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
@@ -62,13 +66,16 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "16.3.0",
     "eslint-plugin-no-relative-import-paths": "^1.7.3",
+    "eslint-plugin-storybook": "^11.1.2",
     "husky": "^9.1.7",
     "jsdom": "^30.1.3",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "raw-loader": "^4.0.2",
+    "storybook": "^11.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
+    "vite": "^8.4.6",
     "vitest": "^5.1.0",
     "wrangler": "^4.162.0"
   }
