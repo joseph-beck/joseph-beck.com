@@ -6,7 +6,6 @@ const meta = preview.meta({
   args: {
     variant: 'default',
   },
-  argTypes: {},
   component: TabsList,
   parameters: {},
   render: (args) => (
